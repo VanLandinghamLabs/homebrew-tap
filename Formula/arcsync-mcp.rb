@@ -1,29 +1,29 @@
 class ArcsyncMcp < Formula
   desc "MCP server giving coding agents ArcSync architecture graphs"
   homepage "https://arcsync.dev/docs/mcp"
-  version "0.3.22"
+  version "0.3.24"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/VanLandinghamLabs/arcsync-mcp/releases/download/v0.3.22/arcsync-mcp-0.3.22-darwin-arm64.tar.gz"
-      sha256 "aeca44cd474f7af15d9ed3c1ec80b1258716f4844b6129c0f1350dd46f7abe9a"
+      url "https://github.com/VanLandinghamLabs/arcsync-mcp/releases/download/v0.3.24/arcsync-mcp-0.3.24-darwin-arm64.tar.gz"
+      sha256 "e87759ddd7a7a92ec759da54ce653d8b6c9c070e8a9deaa4eaec4b20e399fc32"
     end
     on_intel do
-      url "https://registry.npmjs.org/arcsync-mcp/-/arcsync-mcp-0.3.22.tgz"
-      sha256 "9d7845b199980ebab688c93256d5299919cf0ef3696aefa13afc6c50f4e79748"
+      url "https://registry.npmjs.org/arcsync-mcp/-/arcsync-mcp-0.3.24.tgz"
+      sha256 "e9b778bb8aceb04e586e36f01bc17cb070edfd7c1144dbf3e85f9e628ac76d6b"
       depends_on "node"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/VanLandinghamLabs/arcsync-mcp/releases/download/v0.3.22/arcsync-mcp-0.3.22-linux-arm64.tar.gz"
-      sha256 "cdb2a91930ab0e06fce09ed4470d4c9d2d0d05858206911c7f0587ac6ebd498f"
+      url "https://github.com/VanLandinghamLabs/arcsync-mcp/releases/download/v0.3.24/arcsync-mcp-0.3.24-linux-arm64.tar.gz"
+      sha256 "2099fde7b2e2fc091ef49ed363daf013dcaf2a7743d63f48e13054e71cbf54c9"
     end
     on_intel do
-      url "https://github.com/VanLandinghamLabs/arcsync-mcp/releases/download/v0.3.22/arcsync-mcp-0.3.22-linux-x64.tar.gz"
-      sha256 "444286ed8ce6347dcfcfc7be78b72f3c9ce54dab9946dac6beb3498915b4a6dd"
+      url "https://github.com/VanLandinghamLabs/arcsync-mcp/releases/download/v0.3.24/arcsync-mcp-0.3.24-linux-x64.tar.gz"
+      sha256 "64a888f8e03f467c4fbfbfd694718245a1d3030bdd98c1e244d1ac630d7fe39e"
     end
   end
 
